@@ -1,0 +1,11 @@
+# Origins of the order-23 reproducibility data
+
+Yuta Kawakami assembled the enumeration programs, witnesses, search records and mathematical verification for *Symmetry and optimal subdesigns at the order-23 determinant record*.
+
+Orrick, Solomon, Dowdeswell and Smith published an order-23 sign matrix at the record. Orrick later reported fourteen inequivalent examples. These are prior results, and the labels used in this supplement refer to the author's local class numbering. [Record construction](https://arxiv.org/abs/math/0304410v1) · [Enumeration, Table 1](https://doi.org/10.1016/j.jspi.2007.05.004)
+
+The 2003 article links to arXiv's [assumed non-exclusive distribution license](https://arxiv.org/licenses/assumed-1991-2003/license.html). This authorizes arXiv to distribute the article. We found no express permission there for third parties to redistribute the article or its typeset matrix display. This distribution includes the mathematical record value, the Gram used by the search, and the author's computed sign factors. The original article and its transcribed sign table are available from the cited source.
+
+The projective sign-factor search yields 60 leaves from the integer Gram in `symmetry-evidence.zip`. For each of the fourteen classes we selected the first leaf in traversal order and applied even row and column parity normalization. Side-preserving graph isomorphism matched all 60 leaves to the earlier class labels. The one-based leaf numbers, in local label order, are 13, 6, 30, 10, 9, 4, 2, 7, 1, 5, 28, 3, 8 and 16. The prime-action check uses the first computed representative and an order-three permutation in its coordinates. Run `python3 check_record_catalog.py` to reconstruct all three packaged copies and verify the control. The separate `replay_symmetry.py` command recompiles the factor search, enumerates the 60 leaves and verifies coverage and inequivalence of all fourteen classes.
+
+The rectangular witnesses, integer search outputs and checks are project computations. Python, NumPy and the C++ toolchain are runtime dependencies obtained separately. Some historical helper modules retain exploratory commands that use the published matrix in its original coordinates. The documented replay entry points operate offline on the generated data in this distribution.
